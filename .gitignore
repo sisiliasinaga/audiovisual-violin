@@ -1,0 +1,74 @@
+# =============== #
+# Unity Generated #
+# =============== #
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Memory Captures
+MemoryCaptures/
+
+# Crash Reports
+SysInfo.json
+
+# =========== #
+# OS Specific #
+# =========== #
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# =========== #
+# IDE Support #
+# =========== #
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Rider
+.idea/
+*.DotSettings.user
+
+# ========== #
+# Cache Data #
+# ========== #
+
+# Unity Cache / Meta Files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ============ #
+# Build Artifacts #
+# ============ #
+
+# Crash reports
+sysinfo.txt
+
+# ============ #
+# Other Tools #
+# ============ #
+
+# Collaborate generated
+.collab/
